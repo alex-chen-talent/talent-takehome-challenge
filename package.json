@@ -1,0 +1,10 @@
+{
+  "name": "talent-takehome-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Take-home challenge for the Senior Infra Engineer role",
+  "scripts": {
+    "postinstall": "node scripts/setup.js",
+    "test": "node test.js"
+  }
+}
